@@ -1,0 +1,126 @@
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #0044cc, #053b8d);
+  padding: 15px 8px;
+  min-height: 70px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white !important;
+}
+
+.navbar .nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  opacity: 0.85;
+}
+
+/* OffCanvas Sidebar */
+.offcanvas {
+  width: 270px !important;
+  background: white;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1);
+  border: none;
+  z-index: 1050;
+}
+
+/* Sidebar Header */
+.offcanvas-header {
+  background-color: #007bff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.offcanvas-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Close Button */
+.offcanvas-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.offcanvas-header button:hover {
+  opacity: 0.8;
+}
+
+/* Sidebar Body */
+.offcanvas-body {
+  padding: 15px;
+  overflow-y: auto;
+}
+
+/* Sidebar Menu Items */
+.list-group-item {
+  background-color: white !important;
+  border: none !important;
+  padding: 12px 15px;
+  font-size: 1rem;
+  color: #333;
+  transition: background 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.list-group-item:hover {
+  background-color: #f1f1f1 !important;
+  border-radius: 6px;
+}
+
+/* Active Link */
+.list-group-item.active {
+  background: #e9ecef !important;
+  border-radius: 6px;
+}
+
+/* Sidebar Icons */
+.list-group-item svg {
+  color: black;
+  font-size: 18px;
+}
+
+/* Logout Button */
+.logout-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 30px;
+  transition: background 0.3s ease-in-out;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+}
+
+.logout-btn:hover {
+  background-color: #c82333;
+}

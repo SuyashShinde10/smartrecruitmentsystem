@@ -1,0 +1,140 @@
+/* Navbar Styles */
+.navbar {
+    background: linear-gradient(to right, #0044cc, #0066ff);
+    padding: 12px 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .navbar-brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .navbar-brand:hover {
+    color: #ffdd57;
+  }
+  
+  /* Menu Button (☰) */
+  .menu-btn {
+    font-size: 24px;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .menu-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  /* OffCanvas Sidebar */
+  .offcanvas {
+    background: #ffffff;
+    box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.2);
+    width: 260px;
+    position: fixed;
+    top: 0;
+    left: -260px; /* Initially hidden */
+    height: 100%;
+    overflow-y: auto;
+    transition: left 0.3s ease-in-out;
+    z-index: 1050;
+  }
+  
+  .offcanvas.show {
+    left: 0; /* Slide-in effect */
+  }
+  
+  /* OffCanvas Header */
+  .offcanvas-header {
+    background: #0044cc;
+    color: white;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .offcanvas-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  /* Close Button */
+  .offcanvas .btn {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .offcanvas .btn:hover {
+    color: #ffdd57;
+  }
+  
+  /* OffCanvas Navigation */
+  .offcanvas-body {
+    padding: 10px 0;
+  }
+  
+  .list-group-item {
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .list-group-item a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .list-group-item:hover {
+    background: #f4f4f4;
+  }
+  
+  /* Logout Button */
+  .btn-danger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .btn-danger:hover {
+    background: #cc0000;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .navbar-brand {
+      font-size: 1.2rem;
+    }
+    
+    .menu-btn {
+      font-size: 22px;
+    }
+    
+    .offcanvas {
+      width: 230px;
+    }
+    
+    .list-group-item {
+      font-size: 0.95rem;
+    }
+  }
+  

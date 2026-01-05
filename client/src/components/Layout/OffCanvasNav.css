@@ -1,0 +1,145 @@
+/* OffCanvas Sidebar Styles */
+.offcanvas {
+    background: linear-gradient(135deg, #ffffff, #f5f5f5); /* Default light gradient background */
+    color: #333333; /* Dark text for better contrast */
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease; /* Smooth transition for width */
+    box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for a lifted effect */
+    border: none; /* Remove all borders from the sidebar */
+  }
+  
+  /* Add dark background when src is given (assumed to be a class or ID, adjust selector) */
+  .offcanvas[src] {
+    background: linear-gradient(135deg, #333333, #1a1a1a); /* Dark gradient for the sidebar */
+    color: white; /* Light text color for dark background */
+  }
+  
+  /* Header */
+  .offcanvas-header {
+    background-color: #f1f1f1; /* Light gray for header */
+    padding: 15px 20px;
+    border: none; /* Ensure there's no border */
+  }
+  
+  .offcanvas-header[src] {
+    background-color: #222222; /* Dark background for header if src is provided */
+  }
+  
+  /* Title */
+  .offcanvas-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #333333; /* Dark text for better contrast */
+    border: none; /* Remove border */
+    margin-bottom: 15px; /* Add some space below the title */
+  }
+  
+  .offcanvas-title[src] {
+    color: white; /* White text when src is applied */
+  }
+  
+  /* Sidebar body */
+  .offcanvas-body {
+    padding: 20px;
+    overflow-y: auto;
+    color: #333333; /* Dark text for readability */
+    border: none; /* Remove any unwanted borders */
+  }
+  
+  .offcanvas-body[src] {
+    color: white; /* White text for dark background */
+  }
+  
+  .list-group-item {
+    background-color: transparent; /* Transparent background for list items */
+    border: none !important; /* Force removal of borders */
+    padding: 12px 15px;
+    font-size: 1rem;
+    color: #333333; /* Dark text color */
+    transition: all 0.3s ease-in-out; /* Smooth transition for hover */
+    margin-bottom: 10px; /* Add space between items */
+  }
+  
+  .list-group-item[src] {
+    color: white; /* White text when src is provided */
+    background-color: rgba(0, 0, 0, 0.1); /* Slight dark background */
+  }
+  
+  .list-group-item:hover {
+    background-color: rgba(0, 0, 0, 0.15); /* Darker hover effect */
+  }
+  
+  .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none; /* Remove underline */
+    color: #333333;
+    font-size: 1.1rem;
+    padding: 10px;
+    transition: all 0.3s ease-in-out; /* Smooth transition for hover */
+    border: none; /* Remove any border */
+    margin-bottom: 10px; /* Add space between navigation items */
+  }
+  
+  .nav-link[src] {
+    color: white; /* White text when src is applied */
+  }
+  
+  .nav-link:hover {
+    color: #0056b3; /* Change to blue on hover */
+  }
+  
+  /* Button Styling */
+  .btn {
+    background-color: #007bff; /* Blue background for buttons */
+    color: white;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+    border: none; /* Remove borders */
+    margin-top: 10px; /* Add space above the button */
+  }
+  
+  .btn[src] {
+    background-color: #0056b3; /* Darker blue when src is applied */
+  }
+  
+  .btn:hover {
+    background-color: #0056b3; /* Darker blue for hover */
+  }
+  
+  /* Footer */
+  .offcanvas-footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #f1f1f1;
+    color: #333333;
+    padding: 15px 20px;
+    text-align: center;
+    border: none; /* Remove footer border */
+    margin-top: 20px; /* Space between footer and last item */
+  }
+  
+  .offcanvas-footer[src] {
+    background-color: #222222; /* Dark footer background when src is given */
+    color: white; /* White text for dark footer */
+  }
+  
+  @media (max-width: 768px) {
+    .offcanvas {
+      width: 280px; /* Wider for small screens */
+    }
+  
+    .list-group-item {
+      font-size: 1.2rem; /* Increase font size on smaller screens */
+    }
+  
+    .nav-link {
+      font-size: 1.2rem; /* Larger font for mobile view */
+    }
+  }
+  

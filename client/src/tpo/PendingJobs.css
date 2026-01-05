@@ -1,0 +1,88 @@
+/* ApproveJobs.css */
+.approve-jobs-container {
+    display: flex;
+  }
+  
+  .main-content {
+    margin-left: 260px;
+    padding: 20px;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    color: #192a56;
+    width: 100%;
+  }
+  
+  .page-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #192a56;
+  }
+  
+  .filter-container {
+    margin-top: 20px;
+  }
+  
+  .filter-label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #192a56;
+  }
+  
+  .filter-select {
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+  }
+  
+  .job-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+  }
+  
+  .job-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #192a56;
+  }
+  
+  .job-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  .approve-button,
+  .reject-button {
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    color: white;
+  }
+  
+  .approve-button {
+    background-color: #27ae60;
+  }
+  
+  .reject-button {
+    background-color: #e74c3c;
+  }
+  
+  .approve-button:hover,
+  .reject-button:hover {
+    opacity: 0.9;
+  }
+  
